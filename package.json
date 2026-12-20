@@ -1,0 +1,2 @@
+{"name":"weathernova","version":"1.0.0","private":true,"scripts":{"android":"npx cap sync android && npx cap open android"},
+"dependencies":{"@capacitor/android":"^6.1.0","@capacitor/cli":"^6.1.0","@capacitor/core":"^6.1.0"}}
